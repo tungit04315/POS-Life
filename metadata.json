@@ -1,0 +1,6 @@
+{
+  "name": "POS Lite - Offline Sale Management",
+  "description": "Offline-first desktop POS application built with React, Express, and SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
